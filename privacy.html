@@ -22,7 +22,7 @@
 
   <article id="he" lang="he">
     <h1>מדיניות פרטיות</h1>
-    <div class="meta">עודכן לאחרונה: 23 בנובמבר 2026</div>
+    <div class="meta">עודכן לאחרונה: 31 בדצמבר 2026</div>
 
     <h2>1. מבוא</h2>
     <p>NotifSnooze ("האפליקציה") היא כלי עזר מקומי שמאפשר לתזמן ולדחות (Snooze) התראות. מסמך זה מסביר איזה מידע האפליקציה ניגשת אליו, למה, ואיך הוא נשמר, בהתאם למדיניות Google Play.</p>
@@ -32,6 +32,7 @@
       <li>האפליקציה <strong>אינה</strong> אוספת, שולחת או משתפת מידע אישי, תוכן הודעות, שמות אנשי קשר או מזהי מכשיר עם שום שרת, שירות ענן או צד שלישי.</li>
       <li>לאפליקציה אין הרשאת גישה לאינטרנט.</li>
       <li>אין באפליקציה כלי אנליטיקה, ערכות פרסום (Ads SDK), עוגיות או כלי מעקב.</li>
+      <li>לתזכורות לפי מקום האפליקציה משתמשת בשירות ה-Geofencing של Google Play services שבמכשיר, כדי לדעת מתי הגעת למקום שבחרת או יצאת ממנו. האפליקציה עצמה לא שולחת את המיקום לשום שרת.</li>
     </ul>
 
     <h2>3. מידע שהאפליקציה ניגשת אליו במכשיר</h2>
@@ -43,11 +44,13 @@
       <li><strong>שליחת התראות</strong> (<code>POST_NOTIFICATIONS</code>): הקפצת התזכורת במועד שקבעת.</li>
       <li><strong>תזמון מדויק</strong> (<code>SCHEDULE_EXACT_ALARM</code>): הפעלת התזכורת בדקה המדויקת באמצעות AlarmManager.</li>
       <li><strong>הפעלה אחרי אתחול</strong> (<code>RECEIVE_BOOT_COMPLETED</code>): תזמון מחדש של תזכורות פתוחות אחרי הפעלה מחדש של המכשיר.</li>
+      <li><strong>מיקום</strong> (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>, <code>ACCESS_BACKGROUND_LOCATION</code>): נודניק אוסף נתוני מיקום כדי להפעיל תזכורות כשתגיע למקום שבחרת או תצא ממנו, ותזכורות כשתתחבר לרשת Wi-Fi שבחרת, גם כשהאפליקציה סגורה או לא בשימוש. Android חושף את שם רשת ה-Wi-Fi רק לאפליקציות עם גישה למיקום. ההרשאות מתבקשות רק כשמוסיפים לתזכורת תנאי של מקום או של רשת Wi-Fi, אחרי מסך הסבר. המיקום נבדק במכשיר בלבד, לא נשמרת היסטוריית מיקום, והוא לא נשלח לשרת או לצד שלישי ולא משמש לפרסומות.</li>
+      <li><strong>מכשירים בקרבת מקום</strong> (<code>BLUETOOTH_CONNECT</code>): הפעלת תזכורת כשמתחברים למכשיר בלוטות' שבחרת או מתנתקים ממנו, למשל הרכב. מתבקשת רק כשמוסיפים תנאי כזה.</li>
     </ol>
 
     <h2>5. אבטחת מידע</h2>
     <ul>
-      <li>תוכן ההתראות והתזכורות נשמר מוצפן במסד נתונים מקומי, עם מפתחות שמנוהלים ב-Android Keystore.</li>
+      <li>תוכן ההתראות והתזכורות, כולל המקומות, שמות רשתות ה-Wi-Fi ומכשירי הבלוטות' של תזכורות לפי תנאים, נשמר מוצפן במסד נתונים מקומי, עם מפתחות שמנוהלים ב-Android Keystore.</li>
       <li>המידע נמצא באזור הפרטי של האפליקציה, ואפליקציות אחרות לא יכולות לגשת אליו.</li>
     </ul>
 
@@ -75,7 +78,7 @@
 
   <article id="en" lang="en">
     <h1>Privacy Policy</h1>
-    <div class="meta">Last updated: November 23, 2026</div>
+    <div class="meta">Last updated: December 31, 2026</div>
 
     <h2>1. Introduction</h2>
     <p>NotifSnooze ("the App") is an on-device utility for scheduling and snoozing notifications. This policy explains what data the App accesses, why, and how it is stored, in line with the Google Play User Data policy.</p>
@@ -85,6 +88,7 @@
       <li>The App does <strong>not</strong> collect, transmit or share any personal information, notification content, contact names or device identifiers with any server, cloud service or third party.</li>
       <li>The App does not request internet access.</li>
       <li>The App contains no analytics, advertising SDKs, cookies or tracking libraries.</li>
+      <li>For reminders by place, the App uses the Geofencing service of Google Play services on the device to learn when you arrive at or leave a place you chose. The App itself never sends your location to any server.</li>
     </ul>
 
     <h2>3. Data the App accesses on your device</h2>
@@ -96,11 +100,13 @@
       <li><strong>Post notifications</strong> (<code>POST_NOTIFICATIONS</code>): delivers the reminder at the time you set.</li>
       <li><strong>Exact alarms</strong> (<code>SCHEDULE_EXACT_ALARM</code>): fires the reminder at the exact minute via Android AlarmManager.</li>
       <li><strong>Run at startup</strong> (<code>RECEIVE_BOOT_COMPLETED</code>): reschedules pending reminders after the device restarts.</li>
+      <li><strong>Location</strong> (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>, <code>ACCESS_BACKGROUND_LOCATION</code>): Nudnik collects location data to enable reminders when you arrive at or leave a place you chose, and reminders when you connect to a Wi-Fi network you chose, even when the app is closed or not in use. Android reveals the connected Wi-Fi network's name only to apps with location access. These permissions are requested only when you add a place or Wi-Fi condition to a reminder, after an in-app explanation. Location is checked on the device only, no location history is kept, and it is never sent to a server or third party or used for ads.</li>
+      <li><strong>Nearby devices</strong> (<code>BLUETOOTH_CONNECT</code>): fires a reminder when you connect to or disconnect from a Bluetooth device you chose, such as your car. Requested only when you add one.</li>
     </ol>
 
     <h2>5. Data security</h2>
     <ul>
-      <li>Notification and reminder content is stored encrypted in a local database, using keys managed by the Android Keystore.</li>
+      <li>Notification and reminder content, including the places, Wi-Fi network names and Bluetooth devices of reminders by conditions, is stored encrypted in a local database, using keys managed by the Android Keystore.</li>
       <li>Data stays in the App's private storage and cannot be accessed by other apps.</li>
     </ul>
 
